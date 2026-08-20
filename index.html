@@ -1,0 +1,811 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For Ninu 🌼❤️</title>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@500;600;700&family=Poppins:wght@300;400;500;600&display=swap');
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+html{
+  scroll-behavior:smooth;
+}
+
+body{
+  min-height:100vh;
+  overflow-x:hidden;
+  font-family:Poppins,sans-serif;
+  background:
+    radial-gradient(circle at 20% 20%,#ffe4ef 0%,transparent 30%),
+    radial-gradient(circle at 80% 30%,#fff3cf 0%,transparent 28%),
+    linear-gradient(145deg,#fff7fb,#fffaf0,#fdf1f7);
+  color:#604b57;
+}
+
+/* ---------- BACKGROUND ---------- */
+
+.bg-glow{
+  position:fixed;
+  width:320px;
+  height:320px;
+  border-radius:50%;
+  filter:blur(70px);
+  opacity:.35;
+  pointer-events:none;
+}
+
+.glow1{
+  background:#ffb8d2;
+  top:-100px;
+  left:-100px;
+}
+
+.glow2{
+  background:#ffe59a;
+  right:-100px;
+  bottom:-100px;
+}
+
+/* ---------- FLOWERS ---------- */
+
+.flower{
+  position:fixed;
+  z-index:2;
+  font-size:30px;
+  pointer-events:none;
+  animation:sway 4s ease-in-out infinite;
+}
+
+.f1{left:5%;top:12%}
+.f2{right:7%;top:18%;animation-delay:1s}
+.f3{left:8%;bottom:14%;animation-delay:2s}
+.f4{right:8%;bottom:12%;animation-delay:1.5s}
+
+@keyframes sway{
+  50%{
+    transform:rotate(12deg) translateY(-7px);
+  }
+}
+
+/* ---------- FALLING PETALS ---------- */
+
+.petal{
+  position:fixed;
+  top:-30px;
+  z-index:20;
+  pointer-events:none;
+  animation:fall linear forwards;
+}
+
+@keyframes fall{
+  0%{
+    transform:translateY(-20px) rotate(0deg);
+    opacity:1;
+  }
+  100%{
+    transform:translateY(110vh) rotate(500deg);
+    opacity:0;
+  }
+}
+
+/* ---------- OPENING ---------- */
+
+#opening{
+  position:fixed;
+  inset:0;
+  z-index:100;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  text-align:center;
+  padding:25px;
+  background:
+    radial-gradient(circle,#fff5fa,#ffeaf3 55%,#fff8e9);
+  transition:1s ease;
+}
+
+.open-box{
+  max-width:500px;
+  animation:appear 1.5s ease;
+}
+
+.open-small{
+  font-size:13px;
+  letter-spacing:3px;
+  color:#b77a93;
+  margin-bottom:18px;
+}
+
+.open-title{
+  font-family:"Dancing Script",cursive;
+  font-size:65px;
+  line-height:1;
+  color:#d85e8d;
+  margin-bottom:12px;
+}
+
+.open-sub{
+  font-size:15px;
+  line-height:1.8;
+  color:#806a76;
+  margin-bottom:28px;
+}
+
+.open-btn{
+  border:none;
+  background:linear-gradient(135deg,#e978a3,#d95788);
+  color:white;
+  padding:15px 30px;
+  border-radius:50px;
+  font-size:15px;
+  cursor:pointer;
+  box-shadow:0 12px 30px rgba(205,82,130,.3);
+  transition:.3s;
+}
+
+.open-btn:hover{
+  transform:translateY(-3px) scale(1.03);
+}
+
+@keyframes appear{
+  from{
+    opacity:0;
+    transform:translateY(30px) scale(.95);
+  }
+  to{
+    opacity:1;
+    transform:none;
+  }
+}
+
+/* ---------- MAIN ---------- */
+
+#main{
+  display:none;
+  padding:45px 18px 70px;
+}
+
+.container{
+  width:min(700px,100%);
+  margin:auto;
+}
+
+/* ---------- HERO ---------- */
+
+.hero{
+  text-align:center;
+  padding:30px 10px 20px;
+}
+
+.mini{
+  font-size:12px;
+  letter-spacing:3px;
+  color:#b78398;
+}
+
+.hero h1{
+  font-family:"Dancing Script",cursive;
+  font-size:65px;
+  color:#d65d8b;
+  margin:7px 0;
+}
+
+.hero p{
+  font-size:14px;
+  color:#8a727e;
+}
+
+/* ---------- DUDU BUBU ---------- */
+
+.couple{
+  height:270px;
+  position:relative;
+  display:flex;
+  justify-content:center;
+  align-items:end;
+  gap:10px;
+  margin-top:10px;
+}
+
+.character{
+  position:relative;
+  width:170px;
+  height:190px;
+  animation:bounce 3s ease-in-out infinite;
+}
+
+.character:nth-child(2){
+  animation-delay:.4s;
+}
+
+@keyframes bounce{
+  50%{
+    transform:translateY(-8px);
+  }
+}
+
+/* cute bunny */
+
+.bunny .body{
+  position:absolute;
+  width:125px;
+  height:115px;
+  border-radius:50% 50% 43% 43%;
+  background:#fff;
+  left:25px;
+  bottom:0;
+  box-shadow:0 8px 20px rgba(120,90,100,.12);
+}
+
+.bunny .ear{
+  position:absolute;
+  width:43px;
+  height:88px;
+  background:#fff;
+  border-radius:50px;
+  top:0;
+}
+
+.bunny .ear:after{
+  content:"";
+  position:absolute;
+  inset:9px;
+  background:#ffc9dc;
+  border-radius:50px;
+}
+
+.bunny .ear1{left:40px;transform:rotate(-12deg)}
+.bunny .ear2{right:40px;transform:rotate(12deg)}
+
+.bunny .face{
+  position:absolute;
+  width:110px;
+  height:100px;
+  background:#fff;
+  border-radius:50%;
+  left:32px;
+  top:38px;
+}
+
+.eye{
+  position:absolute;
+  width:8px;
+  height:11px;
+  border-radius:50%;
+  background:#493a42;
+  top:43px;
+}
+
+.eye.left{left:28px}
+.eye.right{right:28px}
+
+.nose{
+  position:absolute;
+  left:50%;
+  top:55px;
+  transform:translateX(-50%);
+  font-size:13px;
+}
+
+.cheek{
+  position:absolute;
+  width:20px;
+  height:10px;
+  background:#ffb4ca;
+  opacity:.6;
+  border-radius:50%;
+  top:57px;
+}
+
+.cheek.left{left:8px}
+.cheek.right{right:8px}
+
+/* bear */
+
+.bear .body{
+  position:absolute;
+  width:130px;
+  height:120px;
+  background:#c58b62;
+  border-radius:48% 48% 42% 42%;
+  left:20px;
+  bottom:0;
+}
+
+.bear .face{
+  position:absolute;
+  width:115px;
+  height:105px;
+  background:#d59a70;
+  border-radius:50%;
+  left:27px;
+  top:38px;
+}
+
+.bear .ear{
+  position:absolute;
+  width:45px;
+  height:45px;
+  background:#b77a54;
+  border-radius:50%;
+  top:27px;
+}
+
+.bear .ear1{left:22px}
+.bear .ear2{right:22px}
+
+.bear .eye{
+  top:47px;
+}
+
+.bear .eye.left{left:30px}
+.bear .eye.right{right:30px}
+
+.bear .nose{
+  top:57px;
+}
+
+.bear .cheek{
+  top:64px;
+}
+
+.bear .cheek.left{left:7px}
+.bear .cheek.right{right:7px}
+
+/* floating heart */
+
+.couple-heart{
+  position:absolute;
+  top:65px;
+  left:50%;
+  transform:translateX(-50%);
+  font-size:30px;
+  animation:heartbeat 1.4s infinite;
+  z-index:5;
+}
+
+@keyframes heartbeat{
+  50%{
+    transform:translateX(-50%) scale(1.35);
+  }
+}
+
+/* ---------- MESSAGE ---------- */
+
+.paper{
+  margin-top:20px;
+  background:rgba(255,255,255,.78);
+  border:1px solid rgba(238,171,197,.5);
+  border-radius:32px;
+  padding:30px 25px;
+  box-shadow:0 20px 60px rgba(160,100,130,.13);
+  backdrop-filter:blur(10px);
+}
+
+.paper-top{
+  text-align:center;
+  font-family:"Dancing Script",cursive;
+  font-size:34px;
+  color:#cf608a;
+  margin-bottom:22px;
+}
+
+.message{
+  font-size:15px;
+  line-height:2;
+}
+
+.message p{
+  margin-bottom:17px;
+}
+
+.highlight{
+  color:#d05283;
+  font-weight:600;
+}
+
+.signature{
+  text-align:right;
+  margin-top:25px;
+  font-family:"Dancing Script",cursive;
+  font-size:30px;
+  color:#cc668b;
+}
+
+/* ---------- FINAL ---------- */
+
+.final{
+  text-align:center;
+  padding:50px 15px 10px;
+}
+
+.final-flower{
+  font-size:42px;
+  animation:bounce 2s infinite;
+}
+
+.final h2{
+  font-family:"Dancing Script",cursive;
+  font-size:42px;
+  color:#d35c89;
+  margin:12px 0;
+}
+
+.final p{
+  font-size:14px;
+  line-height:1.9;
+  color:#806d78;
+}
+
+.forever{
+  margin-top:25px;
+  font-size:12px;
+  letter-spacing:2px;
+  color:#b98b9d;
+}
+
+/* ---------- MOBILE ---------- */
+
+@media(max-width:500px){
+
+  .open-title{
+    font-size:55px;
+  }
+
+  .hero h1{
+    font-size:56px;
+  }
+
+  .character{
+    transform:scale(.82);
+    margin:0 -20px;
+  }
+
+  .couple{
+    gap:0;
+  }
+
+  .couple-heart{
+    top:78px;
+  }
+
+  .paper{
+    padding:25px 20px;
+  }
+
+  .message{
+    font-size:14px;
+    line-height:1.9;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<div class="bg-glow glow1"></div>
+<div class="bg-glow glow2"></div>
+
+<div class="flower f1">🌼</div>
+<div class="flower f2">🌼</div>
+<div class="flower f3">🌼</div>
+<div class="flower f4">🌼</div>
+
+<!-- OPENING SCREEN -->
+
+<section id="opening">
+
+  <div class="open-box">
+
+    <div class="open-small">
+      JUST FOR YOU
+    </div>
+
+    <div class="open-title">
+      Ninu 🌼
+    </div>
+
+    <div class="open-sub">
+      Ek chhoti si cheez hai jo maine<br>
+      tere liye dil se banayi hai... ❤️
+    </div>
+
+    <button class="open-btn" onclick="openPage()">
+      Open it 🌼
+    </button>
+
+  </div>
+
+</section>
+
+
+<!-- MAIN PAGE -->
+
+<main id="main">
+
+<div class="container">
+
+  <section class="hero">
+
+    <div class="mini">
+      FOR MY FAVORITE PERSON
+    </div>
+
+    <h1>
+      Ninu ❤️
+    </h1>
+
+    <p>
+      Dudu & Bubu ki taraf se ek dil ki baat...
+    </p>
+
+  </section>
+
+
+  <!-- DUDU BUBU -->
+
+  <section class="couple">
+
+    <div class="character bunny">
+
+      <div class="ear ear1"></div>
+      <div class="ear ear2"></div>
+
+      <div class="face">
+
+        <div class="eye left"></div>
+        <div class="eye right"></div>
+
+        <div class="nose">♡</div>
+
+        <div class="cheek left"></div>
+        <div class="cheek right"></div>
+
+      </div>
+
+      <div class="body"></div>
+
+    </div>
+
+
+    <div class="couple-heart">
+      ❤️
+    </div>
+
+
+    <div class="character bear">
+
+      <div class="ear ear1"></div>
+      <div class="ear ear2"></div>
+
+      <div class="face">
+
+        <div class="eye left"></div>
+        <div class="eye right"></div>
+
+        <div class="nose">♥</div>
+
+        <div class="cheek left"></div>
+        <div class="cheek right"></div>
+
+      </div>
+
+      <div class="body"></div>
+
+    </div>
+
+  </section>
+
+
+  <!-- MESSAGE -->
+
+  <section class="paper">
+
+    <div class="paper-top">
+      Ninu, mujhe kuch kehna hai... 🌼
+    </div>
+
+    <div class="message">
+
+      <p>
+        Mujhe nahi pata ye sab kaise bolna chahiye,
+        but kuch time se mujhe realize ho raha hai ki
+        <span class="highlight">main tujhe bahot pareshan kar raha hu.</span>
+      </p>
+
+      <p>
+        Aur sabse zyada bura mujhe is baat ka lagta hai
+        ki jab tujhe meri help ya support chahiye hoti hai,
+        tab main wo bhi nahi kar paa raha jaise mujhe karna chahiye.
+      </p>
+
+      <p>
+        Mujhe khud se bhi bura lag raha hai...
+        kyunki tu mere liye important hai aur phir bhi
+        main kabhi-kabhi cheezein aur difficult kar deta hu.
+      </p>
+
+      <p>
+        Kabhi-kabhi mujhe darr lagta hai ki meri wajah se
+        humare beech sab kharab na ho jaye.
+        <span class="highlight">
+          Main tujhe lose nahi karna chahta. ❤️
+        </span>
+      </p>
+
+      <p>
+        Main ye sab tujhe guilty feel karane ke liye nahi keh raha,
+        na hi main tujhse kuch force karna chahta hu.
+        Bas honestly accept kar raha hu ki mujhse galtiyan ho rahi hain.
+      </p>
+
+      <p>
+        Main perfect nahi hu...
+        but main apni galtiyan samajhkar genuinely
+        <span class="highlight">
+          better hone ki koshish karna chahta hu.
+        </span>
+      </p>
+
+      <p>
+        Tu jo feel karti hai mujhe honestly bata sakti hai.
+        Main is baar argue ya defend karne ke bajaye
+        pehle tujhe samajhne ki koshish karunga.
+      </p>
+
+      <p>
+        Bas ek cheez chahta hu...
+        agar possible ho, to hum dono milkar
+        cheezein thodi better karne ki koshish karein. 🌼
+      </p>
+
+      <div class="signature">
+        — Tumhara Dudu 🧸❤️
+      </div>
+
+    </div>
+
+  </section>
+
+
+  <!-- END -->
+
+  <section class="final">
+
+    <div class="final-flower">
+      🌼
+    </div>
+
+    <h2>
+      I don't want to lose you.
+    </h2>
+
+    <p>
+      Chahe abhi sab perfect nahi hai,<br>
+      par mere liye tu important hai.<br>
+      Aur main hum dono ke liye better banna chahta hu. ❤️
+    </p>
+
+    <div class="forever">
+      ONE STEP AT A TIME • TOGETHER 🌼
+    </div>
+
+  </section>
+
+</div>
+
+</main>
+
+
+<script>
+
+function openPage(){
+
+  const opening = document.getElementById("opening");
+  const main = document.getElementById("main");
+
+  opening.style.opacity = "0";
+
+  setTimeout(function(){
+
+    opening.style.display = "none";
+    main.style.display = "block";
+
+    window.scrollTo({
+      top:0,
+      behavior:"smooth"
+    });
+
+  },900);
+
+}
+
+
+/* Falling flowers + hearts */
+
+const symbols = ["🌼","🌸","💗","♡","✨"];
+
+function createPetal(){
+
+  const petal = document.createElement("div");
+
+  petal.className = "petal";
+
+  petal.innerHTML =
+    symbols[Math.floor(Math.random()*symbols.length)];
+
+  petal.style.left =
+    Math.random()*100 + "vw";
+
+  petal.style.fontSize =
+    (12 + Math.random()*16) + "px";
+
+  petal.style.animationDuration =
+    (5 + Math.random()*5) + "s";
+
+  document.body.appendChild(petal);
+
+  setTimeout(()=>{
+    petal.remove();
+  },10000);
+
+}
+
+setInterval(createPetal,700);
+
+
+/* Extra heart burst when page opens */
+
+function heartBurst(){
+
+  for(let i=0;i<18;i++){
+
+    setTimeout(()=>{
+
+      const heart=document.createElement("div");
+
+      heart.innerHTML=["❤️","💗","🌼","✨"]
+        [Math.floor(Math.random()*4)];
+
+      heart.style.position="fixed";
+      heart.style.left=(40+Math.random()*20)+"vw";
+      heart.style.top=(45+Math.random()*10)+"vh";
+      heart.style.fontSize=(15+Math.random()*20)+"px";
+      heart.style.zIndex="200";
+      heart.style.pointerEvents="none";
+      heart.style.transition="2s ease";
+
+      document.body.appendChild(heart);
+
+      setTimeout(()=>{
+
+        heart.style.transform=
+          `translate(${(Math.random()-0.5)*300}px,
+          ${-150-Math.random()*250}px) scale(1.4)`;
+
+        heart.style.opacity="0";
+
+      },50);
+
+      setTimeout(()=>heart.remove(),2100);
+
+    },i*70);
+
+  }
+
+}
+
+document.querySelector(".open-btn")
+.addEventListener("click",heartBurst);
+
+</script>
+
+</body>
+    </html>
